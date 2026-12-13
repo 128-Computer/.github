@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/128-Computer/studio/security/advisories/new
+    about: Report a vulnerability privately.
+  - name: Guide
+    url: https://128.computer/guide
+    about: How the studio works, including setting up your agent.

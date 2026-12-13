@@ -1,0 +1,21 @@
+name: Bug
+description: Something in the studio doesn't work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: song
+    attributes:
+      label: Song or link
+      description: A share link or the song code, if it helps reproduce it.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome 140 on macOS

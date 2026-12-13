@@ -1,0 +1,11 @@
+name: Idea
+description: A feature, plugin or sound pack you'd like
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What you want to make and what's in the way today.
+    validations:
+      required: true
